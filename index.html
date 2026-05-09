@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE ROBOT JUDGE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="terminal-container">
+        <div class="screen">
+            <div class="scanline"></div>
+            <h1 class="glitch">ROBOT_JUDGE_v1.0</h1>
+            <p id="status">WAITING FOR INPUT...</p>
+            
+            <div id="display-area">
+                <div id="loader" class="hidden"></div>
+                <h2 id="final-decision"></h2>
+            </div>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="optionsInput" placeholder="Enter options separated by commas (e.g. Pizza, Burger, Sushi)">
+            <button id="executeBtn">EXECUTE DECISION</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
